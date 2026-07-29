@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PassHaven</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">PassHaven</div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+        <div class="container">
+            <h1>Password Manager</h1>
+            <p>We're thrilled to have you here. your digital life contains a lot of important passwords, and we're here to help you manage them all in one secure place.</p>
+            <h2>Your Saved Passwords</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Website</th>
+                        <th>Username</th>
+                        <th>Password</th>
+                        <th>Delete</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Example.com</td>
+                        <td>user@example.com</td>
+                        <td>••••••••</td>
+                        <td>
+                            <button>Delete</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>Add New Password</h2>
+            <form>
+                <label for="website">Website:</label>
+                <input type="text" id="website" name="website" required> <br><br>
+        
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" required> <br><br>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required> <br><br>
+
+                <button class="btn" type="submit">Submit</button>
+            </form>
+        </div>
+    
+<script src="script.js"></script>
+    
+</body>
+</html>
